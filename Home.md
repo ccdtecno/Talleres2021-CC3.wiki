@@ -4,9 +4,10 @@
 
 **Fechas**
 * 5, 7 , 12 y 14 de abril
+
 **Temario**
 
-Datos y APIs
-Manejo de archivos JSON
-Búsqueda de datos
-Visualización en p5.js
+- [Datos y APIs]( )
+- [Manejo de archivos JSON]( )
+- [Búsqueda de datos]( )
+- [Visualización en p5.js]( )
