@@ -3,7 +3,7 @@
 **Objetivos** Brindar una introducción a metodologías de obtención de datos en distintas bases por medio de herramientas de programación y generar visualizaciones creativas con ellos.
 
 **Fechas**
-
+* 5, 7 , 12 y 14 de abril
 **Temario**
 
 Datos y APIs
