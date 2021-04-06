@@ -7,7 +7,7 @@
 
 **Temario**
 
-- [Datos y APIs]( )
-- [Manejo de archivos JSON]( )
-- [Búsqueda de datos]( )
-- [Visualización en p5.js]( )
+- [Introducción a código y datos](https://github.com/ccdtecno/Talleres2021-CC3/wiki/Introducci%C3%B3n-a-C%C3%B3digo-y-Datos )
+- [Clase 2]( )
+- [Clase 3]( )
+- [Clase 4]( )
